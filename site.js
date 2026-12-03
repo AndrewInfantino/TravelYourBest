@@ -211,7 +211,7 @@ const Explorer = (function(){
     if(e.key === 'Enter'){ const a = [...xp.querySelectorAll('.xp-region li:not([hidden]) a')][0]; if(a){ e.preventDefault(); location.href = a.href; } }
   });
   // postcard preview follows hover / focus (desktop)
-  const show = a => { const d = DESTS.find(x => x.n === a.dataset.n); if(!d) return; pImg.src = big(d); pCap.textContent = tybName(d.n); };
+  const show = a => { if(a.dataset.n === '__cruises'){ pImg.src = TYB_ROOT+'images/cruise-oasis-boardwalk-night-couple.webp'; pCap.textContent = L.cruises; return; } const d = DESTS.find(x => x.n === a.dataset.n); if(!d) return; pImg.src = big(d); pCap.textContent = tybName(d.n); };
   xp.querySelectorAll('.xp-region a').forEach(a => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); });
 
   // triggers: "Destinations" in the nav, the burger

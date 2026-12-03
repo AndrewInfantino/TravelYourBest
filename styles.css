@@ -198,7 +198,8 @@ section{padding:clamp(60px,9vw,120px) 0}
 .citytile-txt b{display:block;font-family:var(--serif);font-weight:560;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.05;letter-spacing:-.02em;
   font-variation-settings:"SOFT" 100,"WONK" 0;text-wrap:balance}
 .citytile-txt span{display:block;font-size:.8rem;font-weight:550;opacity:.88;margin-top:4px}
-.citytile--big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.citytile--big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;min-height:100%}
+.citytile--big:last-child{aspect-ratio:4/5}
 .citytile--big .citytile-txt{padding:26px 28px}
 .citytile--big .citytile-txt b{font-size:clamp(1.8rem,3.4vw,3rem)}
 .citytile--big .citytile-txt span{font-size:.92rem}
