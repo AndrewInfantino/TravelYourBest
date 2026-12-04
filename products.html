@@ -91,7 +91,19 @@
 .pr-amz--warm{background:var(--accent);color:#fff}.pr-amz--warm:hover{background:var(--accent-ink)}
 .pr-code--dark{border-color:#17140f}.pr-code--dark .pr-copy{background:#17140f}
 .pr-amz--dark{background:#17140f;color:#fff}.pr-amz--dark:hover{background:#000}
-.pr-amz--green{background:#2b3a2f;color:#fff}.pr-amz--green:hover{background:#1d2820}
+.pr-amz--snow{background:#b9dcf2;color:#0f2b40;box-shadow:inset 0 0 0 1.5px #8cc2e6}.pr-amz--snow:hover{background:#9fcfee}
+.pr-media{position:relative;display:block;flex:none}
+.pr-media img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--paper-2)}
+.pr-media .pr-ico{position:absolute;left:10px;bottom:-14px;width:42px;height:42px;font-size:1.25rem;border-radius:12px;border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.pr-feature .pr-media{width:clamp(150px,17vw,200px)}
+.pr-feature .pr-media .pr-ico{width:48px;height:48px;font-size:1.4rem;border-radius:14px}
+@media (max-width:640px){.pr-feature .pr-media{width:100%;margin-bottom:12px}.pr-feature .pr-media img{aspect-ratio:16/10}}
+.pr-card{overflow:hidden}
+.pr-art{position:relative;display:grid;place-items:center;margin:-22px -20px 4px;height:168px;background-color:var(--tint,#fdeee6);background-image:radial-gradient(rgba(23,20,15,.08) 1px,transparent 1.3px);background-size:14px 14px}
+.pr-art::after{content:"";position:absolute;inset:9px;border:1.5px dashed rgba(23,20,15,.14);border-radius:12px;pointer-events:none}
+.pr-art svg{width:min(78%,230px);height:auto;display:block}
+@media (min-width:700px){.pr-grid:has(> :nth-child(6):last-child){grid-template-columns:repeat(3,1fr)}}
+.pr-tag{position:absolute;top:16px;right:16px;font-size:.64rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:#fff;padding:5px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 </style>
 </head>
 <body class="pg-plain">
@@ -190,7 +202,7 @@
 <p class="pr-disclose">As an Amazon Associate we earn from qualifying purchases. Some other links are also affiliate links. Either way, it costs you nothing extra.</p>
 </div>
 <div class="pr-feature reveal">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🤳</span>
+<span class="pr-media"><img alt="Andrew and Melody taking a selfie-stick photo on a cobbled street in Prague" decoding="async" height="1500" loading="lazy" src="images/prague-couple-cobbled-street-tower.webp" width="1125"/><span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🤳</span></span>
 <div>
 <span class="pr-kick">Our #1 most recommended product</span>
 <h2>Our selfie stick</h2>
@@ -199,7 +211,7 @@
 <a class="pr-amz" href="https://www.amazon.es/dp/B09XHZ8F7F?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">View on Amazon →</a>
 </div>
 <div class="pr-feature pr-esim reveal">
-<span aria-hidden="true" class="pr-ico" style="background:#e6f1f8">📶</span>
+<span class="pr-media"><img alt="The Jewel Changi indoor waterfall at Singapore airport" decoding="async" height="1500" loading="lazy" src="images/singapore-jewel-changi-waterfall.webp" width="1201"/><span aria-hidden="true" class="pr-ico" style="background:#e6f1f8">📶</span></span>
 <div>
 <span class="pr-kick">The eSIM we use</span>
 <h2>Roamless eSIM</h2>
@@ -209,7 +221,7 @@
 <a class="pr-amz pr-amz--blue" href="https://roamless.sjv.io/qWKQky" rel="sponsored noopener" target="_blank">Get Roamless →</a>
 </div>
 <div class="pr-feature pr-print reveal">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">📖</span>
+<span class="pr-media"><img alt="Melody showing her engagement ring next to Andrew in snowy Cappadocia" decoding="async" height="1500" loading="lazy" src="images/cappadocia-engagement-ring-couple.webp" width="1200"/><span aria-hidden="true" class="pr-ico" style="background:#fdeee6">📖</span></span>
 <div>
 <span class="pr-kick">Print your travel memories</span>
 <h2>Chatbooks photo books</h2>
@@ -219,7 +231,7 @@
 <a class="pr-amz pr-amz--warm" href="http://rstr.co/chatbookers/travelyourbest" rel="sponsored noopener" target="_blank">Shop Chatbooks →</a>
 </div>
 <div class="pr-feature reveal">
-<span aria-hidden="true" class="pr-ico" style="background:#ece9e4">🧳</span>
+<span class="pr-media"><img alt="Melody carrying her CabinZero backpack into a grand old train station" decoding="async" height="1254" loading="lazy" src="images/cabinzero-backpack-station-melody.webp" style="object-position:50% 42%" width="1254"/><span aria-hidden="true" class="pr-ico" style="background:#ece9e4">🧳</span></span>
 <div>
 <span class="pr-kick">Our luggage partner</span>
 <h2>CabinZero Bags &amp; Luggage</h2>
@@ -229,43 +241,62 @@
 <a class="pr-amz pr-amz--dark" href="https://www.cabinzero.com/ANDREWLOVESMELODY" rel="sponsored noopener" target="_blank">Shop CabinZero →</a>
 </div>
 <div class="pr-feature reveal">
-<span aria-hidden="true" class="pr-ico" style="background:#e4ebe5">👟</span>
+<span class="pr-media"><img alt="Andrew and Melody in their winter boots by a frozen river at sunset" decoding="async" height="1500" loading="lazy" src="images/xero-boots-winter-river-sunset-couple.webp" style="object-position:50% 72%" width="1125"/><span aria-hidden="true" class="pr-ico" style="background:#e4ebe5">👟</span></span>
 <div>
 <span class="pr-kick">Our footwear partner</span>
 <h2>Xero Shoes &amp; Boots</h2>
 <p>Lightweight, flexible barefoot-style shoes and boots that pack small: comfortable for long days of walking, cobblestones and trails.</p>
 </div>
-<a class="pr-amz pr-amz--green" href="https://xeroshoes.com/?utm_source=4758778&amp;utm_medium=Rak_Affiliate&amp;utm_campaign=TravelYourBest&amp;utm_keyword=JmE5s_UPYc0-.b_GZP9d208j2_Y528lCmQ&amp;ranMID=54010&amp;ranEAID=JmE5s%2FUPYc0&amp;ranSiteID=JmE5s_UPYc0-.b_GZP9d208j2_Y528lCmQ" rel="sponsored noopener" target="_blank">Shop Xero Shoes →</a>
+<a class="pr-amz pr-amz--snow" href="https://xeroshoes.com/?utm_source=4758778&amp;utm_medium=Rak_Affiliate&amp;utm_campaign=TravelYourBest&amp;utm_keyword=JmE5s_UPYc0-.b_GZP9d208j2_Y528lCmQ&amp;ranMID=54010&amp;ranEAID=JmE5s%2FUPYc0&amp;ranSiteID=JmE5s_UPYc0-.b_GZP9d208j2_Y528lCmQ" rel="sponsored noopener" target="_blank">Shop Xero Shoes →</a>
 </div>
 <div class="pr-cat">
 <div class="pr-sub reveal"><h2>Packing &amp; bags</h2><span>Pack smarter, carry less</span></div>
 <div class="pr-grid">
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B08S3SMVYM?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🧳</span>
+<span class="pr-art" style="--tint:#fdeee6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="mc" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0M-1 1L1 -1M4 6L6 4" stroke="#fff" stroke-opacity=".35" stroke-width="1"/></pattern></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="36" y="84" width="128" height="38" rx="8" fill="#2f4a6b"/><rect x="46" y="90" width="108" height="24" rx="4" fill="url(#mc)" stroke-width="1.6"/>
+<rect x="48" y="54" width="104" height="32" rx="7" fill="#fb5a1e"/><rect x="57" y="60" width="86" height="18" rx="4" fill="url(#mc)" stroke-width="1.6"/>
+<rect x="62" y="26" width="76" height="30" rx="7" fill="#7fa6c9"/><rect x="70" y="32" width="60" height="16" rx="4" fill="url(#mc)" stroke-width="1.6"/>
+<path d="M164 96h7v12h-7M152 64h6v10h-6M138 34h6v9h-6" fill="#fff" stroke-width="1.8"/>
+<circle cx="60" cy="86" r="2.4" fill="#fff"/><circle cx="70" cy="56" r="2.2" fill="#fff"/><circle cx="82" cy="28" r="2" fill="#fff"/></g></svg><span class="pr-tag">8 pcs</span></span>
 <h3>BAGAIL Packing Cubes, Set of 8</h3>
 <p>Keep every outfit organised and squeeze more into your suitcase.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
-<a class="pr-card reveal" href="https://www.amazon.es/dp/B0CY2621ML?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🎒</span>
-<h3>KLOSTAIN Cabin Backpack 40×20×25 (20L)</h3>
-<p>Sized for Ryanair's free under-seat allowance, so you skip the cabin bag fee.</p>
-<span class="pr-go">View on Amazon →</span>
-</a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B07RTJV6G4?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🗜️</span>
+<span class="pr-art" style="--tint:#fdeee6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="28" width="132" height="94" rx="12" fill="#eaf4fb"/>
+<rect x="56" y="48" width="84" height="16" rx="5" fill="#fff"/>
+<rect x="50" y="66" width="98" height="22" rx="6" fill="#f2b48f"/><path d="M60 77h78" stroke-width="1.4" stroke-dasharray="3 4"/>
+<rect x="54" y="90" width="92" height="22" rx="6" fill="#5c7fa8"/><path d="M100 90v22" stroke-width="1.4"/>
+<path d="M34 40h132" /><path d="M34 44h132" stroke-width="1.2"/>
+<circle cx="146" cy="58" r="11" fill="#3f8fd2"/><circle cx="146" cy="58" r="4.5" fill="#fff"/>
+<path d="M44 52v56" stroke="#fff" stroke-width="3" opacity=".9"/></g></svg><span class="pr-tag">5-pack</span></span>
 <h3>Amazon Basics Vacuum Storage Bags, 5-pack</h3>
 <p>Compress bulky jackets and jumpers to free up suitcase space.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0DPH5RGQM?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🧴</span>
+<span class="pr-art" style="--tint:#fdeee6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 8c9 0 11 5 11 9s-4 8-11 8v9" fill="none"/>
+<rect x="54" y="34" width="92" height="88" rx="9" fill="#3a3d45"/>
+<rect x="62" y="42" width="76" height="24" rx="4" fill="#dff0f8"/><rect x="62" y="72" width="76" height="20" rx="4" fill="#dff0f8"/><rect x="62" y="98" width="76" height="17" rx="4" fill="#dff0f8"/>
+<rect x="70" y="46" width="11" height="18" rx="3" fill="#fb5a1e" stroke-width="1.6"/><rect x="86" y="50" width="10" height="14" rx="3" fill="#7fa38a" stroke-width="1.6"/><path d="M104 62l18-14" stroke-width="3" stroke="#2d7fc1"/><path d="M104 62l18-14" stroke-width="1.2"/>
+<rect x="70" y="76" width="24" height="12" rx="6" fill="#f2c230" stroke-width="1.6"/><rect x="102" y="74" width="12" height="16" rx="3" fill="#fff" stroke-width="1.6"/><circle cx="125" cy="82" r="6" fill="#e8b4b8" stroke-width="1.6"/>
+<rect x="72" y="102" width="40" height="9" rx="4.5" fill="#fff" stroke-width="1.6"/></g></svg><span class="pr-tag">Hangs up</span></span>
 <h3>Narwey Hanging Toiletry Bag</h3>
 <p>Hangs from a hook or door so everything is easy to reach in small bathrooms.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0BY8SKNJ1?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#fdeee6">🔌</span>
+<span class="pr-art" style="--tint:#fdeee6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="mk" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0M-1 1L1 -1M4 6L6 4" stroke="#23201b" stroke-opacity=".25" stroke-width="1"/></pattern></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 70V36c0-10 8-16 18-16h64c10 0 18 6 18 16v34z" fill="#8a9099"/><path d="M60 64V38c0-6 4-9 10-9h60c6 0 10 3 10 9v26z" fill="url(#mk)" stroke-width="1.6"/>
+<rect x="44" y="70" width="112" height="52" rx="14" fill="#a7acb4"/>
+<path d="M44 70h112" stroke-width="2.6"/><rect x="150" y="65" width="12" height="9" rx="2" fill="#fb5a1e" stroke-width="1.6"/>
+<circle cx="76" cy="96" r="13" fill="none" stroke="#fb5a1e" stroke-width="4"/><circle cx="76" cy="96" r="7" fill="none" stroke="#fb5a1e" stroke-width="3"/>
+<rect x="98" y="84" width="20" height="24" rx="4" fill="#fff" stroke-width="1.8"/><path d="M104 84v-5M112 84v-5" stroke-width="2"/>
+<path d="M128 108c0-14 14-14 14-24" fill="none" stroke-width="3.2" stroke="#2d2f34"/>
+<path d="M60 88h36M60 104h36" stroke-width="1.4" opacity=".55"/></g></svg><span class="pr-tag">Tidy tech</span></span>
 <h3>UGREEN Travel Cable Organizer Bag</h3>
 <p>One tidy pouch for chargers, cables and adapters.</p>
 <span class="pr-go">View on Amazon →</span>
@@ -276,13 +307,25 @@
 <div class="pr-sub reveal"><h2>Tech &amp; power</h2><span>Stay charged anywhere</span></div>
 <div class="pr-grid">
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0B2DRC76L?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#e6f1f8">🌍</span>
+<span class="pr-art" style="--tint:#e6f1f8"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 42l18-14h62l-18 14z" fill="#f3f4f6"/><path d="M124 42l18-14v66l-18 14z" fill="#dfe2e6"/>
+<rect x="58" y="42" width="66" height="66" rx="8" fill="#fff"/>
+<rect x="68" y="54" width="18" height="7" rx="1.5" fill="#2d7fc1" stroke-width="1.6"/><rect x="68" y="66" width="18" height="7" rx="1.5" fill="#2d7fc1" stroke-width="1.6"/>
+<rect x="94" y="54" width="16" height="6" rx="3" fill="#23201b" stroke-width="1.4"/><rect x="94" y="66" width="16" height="6" rx="3" fill="#23201b" stroke-width="1.4"/>
+<circle cx="80" cy="92" r="4" fill="#fff"/><circle cx="102" cy="92" r="4" fill="#fff"/><path d="M78 92h-0M100 92" />
+<rect x="130" y="50" width="6" height="14" rx="3" fill="#fb5a1e" stroke-width="1.4"/><rect x="130" y="72" width="6" height="14" rx="3" fill="#7fa38a" stroke-width="1.4"/>
+<path d="M78 108v14M90 108v14" stroke-width="3.4"/><path d="M104 108v10" stroke-width="3.4"/></g></svg><span class="pr-tag">4 USB ports</span></span>
 <h3>TESSAN Universal Plug Adapter</h3>
 <p>Works in most countries, with 2 USB-A and 2 USB-C ports to charge several devices at once.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B07PNL5STG?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#e6f1f8">🔋</span>
+<span class="pr-art" style="--tint:#e6f1f8"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 22c0-14 26-12 30-2s-8 22 6 26" fill="none" stroke-width="3.2"/>
+<g transform="rotate(-8 100 76)"><rect x="56" y="26" width="88" height="96" rx="14" fill="#1f2328"/><rect x="92" y="21" width="16" height="7" rx="2" fill="#bfc4ca" stroke-width="1.6"/>
+<path d="M68 38v70" stroke="#fff" stroke-opacity=".18" stroke-width="5"/>
+<circle cx="84" cy="106" r="3" fill="#5ec1f0" stroke="none"/><circle cx="94" cy="106" r="3" fill="#5ec1f0" stroke="none"/><circle cx="104" cy="106" r="3" fill="#5ec1f0" stroke="none"/><circle cx="114" cy="106" r="3" fill="#3d4148" stroke="none"/>
+<path d="M95 60l-8 14h10l-6 14 16-18h-10l6-10z" fill="#fb5a1e" stroke-width="1.6"/></g></g></svg><span class="pr-tag">10,000 mAh</span></span>
 <h3>INIU Power Bank 10000mAh</h3>
 <p>Slim, fast-charging backup battery for long days of maps and photos.</p>
 <span class="pr-go">View on Amazon →</span>
@@ -293,37 +336,67 @@
 <div class="pr-sub reveal"><h2>Comfort on the go</h2><span>For flights, beaches and rainy days</span></div>
 <div class="pr-grid">
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B09YQCNWNJ?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">😴</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M66 34C40 52 42 112 100 114C158 112 160 52 134 34" fill="none" stroke-width="34"/>
+<path d="M66 34C40 52 42 112 100 114C158 112 160 52 134 34" fill="none" stroke="#9aa6b2" stroke-width="29.5"/>
+<path d="M66 34C40 52 42 112 100 114C158 112 160 52 134 34" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M82 112c6 6 30 6 36 0" fill="none" stroke-width="1.6"/>
+<circle cx="134" cy="34" r="6" fill="#fb5a1e"/><circle cx="66" cy="34" r="6" fill="#fb5a1e"/>
+<path d="M120 112c-4-12-4-20 6-28" fill="none" stroke-width="1.6" opacity=".55"/></g></svg><span class="pr-tag">Chin support</span></span>
 <h3>BCOZZY Travel Neck Pillow</h3>
 <p>Supports your head and chin so you can actually sleep on long flights.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0BK98QDGP?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">💧</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="86" y="10" width="28" height="22" rx="6" fill="#23201b"/><path d="M114 16c14 0 14 12 0 12" fill="none" stroke-width="3"/>
+<rect x="88" y="31" width="24" height="7" rx="2" fill="#c9ced3"/>
+<path d="M88 38c-8 6-10 12-10 22v52c0 7 5 12 12 12h20c7 0 12-5 12-12V60c0-10-2-16-10-22z" fill="#7fa38a"/>
+<path d="M88 54v56" stroke="#fff" stroke-opacity=".5" stroke-width="4"/>
+<rect x="84" y="74" width="32" height="20" rx="4" fill="#fff" stroke-width="1.6"/><path d="M90 84h20" stroke="#fb5a1e" stroke-width="3"/>
+<circle cx="150" cy="40" r="3" fill="#5ec1f0" stroke="none"/><circle cx="158" cy="52" r="2" fill="#5ec1f0" stroke="none"/><path d="M48 46c4-6 4-10 0-14M56 48c4-6 4-10 0-14" fill="none" stroke="#fb5a1e" stroke-width="2"/></g></svg><span class="pr-tag">500 ml</span></span>
 <h3>OTTO KONING Thermal Water Bottle 500ml</h3>
 <p>Stainless steel, keeps drinks cold or hot; refill instead of buying plastic.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B07WCV6X3J?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">🏖️</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="mt" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0M-1 1L1 -1M4 6L6 4" stroke="#23201b" stroke-opacity=".35" stroke-width="1"/></pattern></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="118" y="44" width="46" height="74" rx="10" fill="url(#mt)"/><path d="M128 44c0-12 26-12 26 0" fill="none" stroke-width="1.8"/>
+<rect x="44" y="64" width="104" height="52" rx="26" fill="#2fa3a0"/>
+<path d="M96 64v52M116 64v52" stroke="#fff" stroke-opacity=".55" stroke-width="3"/>
+<circle cx="70" cy="90" r="26" fill="#49bdb9"/>
+<path d="M70 90c0-4 6-4 6 0s-4 9-10 9-11-6-11-12 7-15 15-15 17 7 17 17" fill="none" stroke-width="1.8"/></g></svg><span class="pr-tag">Quick-dry</span></span>
 <h3>4Monster Quick-Dry Travel Towel</h3>
 <p>Light, compact microfibre towel for beaches, hikes and waterfall swims.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B076D6JNZV?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">🛶</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 58h46v54c0 6-4 10-10 10H38c-6 0-10-4-10-10z" fill="#2d7fc1"/><rect x="26" y="44" width="50" height="16" rx="5" fill="#1a4f7d"/><path d="M26 50h-6v14M76 50h6v14" fill="none" stroke-width="2"/><rect x="45" y="62" width="12" height="7" rx="2" fill="#fff" stroke-width="1.4"/>
+<path d="M80 40h50v72c0 6-4 10-10 10H90c-6 0-10-4-10-10z" fill="#fb5a1e"/><rect x="78" y="24" width="54" height="18" rx="5" fill="#a8370e"/><path d="M78 31h-6v16M132 31h6v16" fill="none" stroke-width="2"/><rect x="99" y="45" width="12" height="7" rx="2" fill="#fff" stroke-width="1.4"/><path d="M88 54v56" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
+<path d="M136 70h38v44c0 5-3 8-8 8h-22c-5 0-8-3-8-8z" fill="#f2c230"/><rect x="134" y="58" width="42" height="14" rx="5" fill="#b88a12"/><rect x="149" y="75" width="12" height="6" rx="2" fill="#fff" stroke-width="1.4"/></g></svg><span class="pr-tag">Waterproof</span></span>
 <h3>KYG Waterproof Dry Bag Set</h3>
 <p>Keeps phones and clothes dry on boat trips and snorkelling days.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0B35HBV8G?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">☂️</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 22v-8" stroke-width="3"/>
+<path d="M28 76Q100 0 172 76Q154 66 136 76Q118 66 100 76Q82 66 64 76Q46 66 28 76Z" fill="#2b2f36"/>
+<path d="M100 24L64 76M100 24L136 76M100 24v52" stroke="#fff" stroke-opacity=".35" stroke-width="1.6"/>
+<path d="M100 76v38c0 8-5 12-11 12s-10-4-10-10" fill="none" stroke-width="3"/><rect x="95" y="96" width="10" height="20" rx="3" fill="#fb5a1e" stroke-width="1.6"/>
+<path d="M40 98l-3 7M56 108l-3 7M150 96l-3 7M166 108l-3 7M136 114l-3 7" stroke="#5ec1f0" stroke-width="2.4"/></g></svg><span class="pr-tag">Windproof</span></span>
 <h3>Repel Windproof Folding Umbrella</h3>
 <p>Compact and automatic; we learned in Prague to always pack one.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://sandcloud.com/ANDREW4" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#eaf3ea">🧣</span>
+<span class="pr-art" style="--tint:#eaf3ea"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="bc"><path d="M100 14C78 14 69 32 71 48L40 58C30 62 25 74 29 88L34 120H166L171 88C175 74 170 62 160 58L129 48C131 32 122 14 100 14Z"/></clipPath></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path id="bk" d="M100 14C78 14 69 32 71 48L40 58C30 62 25 74 29 88L34 120H166L171 88C175 74 170 62 160 58L129 48C131 32 122 14 100 14Z" fill="#efe4d4"/>
+<g clip-path="url(#bc)" stroke="none"><rect x="20" y="78" width="160" height="10" fill="#fb5a1e"/><rect x="20" y="92" width="160" height="5" fill="#2fa3a0"/><rect x="20" y="101" width="160" height="10" fill="#e8b4b8"/><rect x="20" y="64" width="160" height="4" fill="#2fa3a0"/></g>
+<path d="M100 14C78 14 69 32 71 48L40 58C30 62 25 74 29 88L34 120H166L171 88C175 74 170 62 160 58L129 48C131 32 122 14 100 14Z" fill="none"/>
+<ellipse cx="100" cy="40" rx="17" ry="19" fill="#d9c7ae"/><path d="M84 52c4 8 28 8 32 0" fill="none" stroke-width="1.6"/>
+<path d="M60 120v-38M140 120v-38" fill="none" stroke-width="1.6" opacity=".6"/></g></svg><span class="pr-tag">Wearable</span></span>
 <h3>Sandcloud Wearable Blanket</h3>
 <p>A cosy blanket you can wear: perfect for chilly flights, cool evenings and beach sunsets.</p>
 <span class="pr-go">View on Sandcloud →</span>
@@ -334,13 +407,28 @@
 <div class="pr-sub reveal"><h2>Security &amp; documents</h2><span>Travel with peace of mind</span></div>
 <div class="pr-grid">
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B0773BGZJJ?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#f1ecf6">🔒</span>
+<span class="pr-art" style="--tint:#f1ecf6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 62V46c0-13 24-13 24 0v16" fill="none" stroke="#9aa1a9" stroke-width="7"/><path d="M58 62V46c0-13 24-13 24 0v16" fill="none" stroke-width="1.4"/>
+<rect x="44" y="60" width="52" height="58" rx="9" fill="#23201b"/>
+<rect x="53" y="88" width="9" height="18" rx="2" fill="#c9ced3" stroke-width="1.4"/><rect x="66" y="88" width="9" height="18" rx="2" fill="#c9ced3" stroke-width="1.4"/><rect x="79" y="88" width="9" height="18" rx="2" fill="#c9ced3" stroke-width="1.4"/>
+<path d="M70 66l6 6-6 6-6-6z" fill="#e4322b" stroke-width="1.2"/>
+<path d="M120 56V40c0-13 24-13 24 0v16" fill="none" stroke="#9aa1a9" stroke-width="7"/><path d="M120 56V40c0-13 24-13 24 0v16" fill="none" stroke-width="1.4"/>
+<rect x="106" y="54" width="52" height="58" rx="9" fill="#fb5a1e"/>
+<rect x="115" y="82" width="9" height="18" rx="2" fill="#fff" stroke-width="1.4"/><rect x="128" y="82" width="9" height="18" rx="2" fill="#fff" stroke-width="1.4"/><rect x="141" y="82" width="9" height="18" rx="2" fill="#fff" stroke-width="1.4"/>
+<path d="M132 60l6 6-6 6-6-6z" fill="#e4322b" stroke-width="1.2"/></g></svg><span class="pr-tag">TSA approved</span></span>
 <h3>Diyife TSA Luggage Padlocks, 2-pack</h3>
 <p>3-digit combination locks that airport security can open without breaking.</p>
 <span class="pr-go">View on Amazon →</span>
 </a>
 <a class="pr-card reveal" href="https://www.amazon.es/dp/B093LSKVBC?tag=travelyourbest-21" rel="sponsored nofollow noopener" target="_blank">
-<span aria-hidden="true" class="pr-ico" style="background:#f1ecf6">🛂</span>
+<span class="pr-art" style="--tint:#f1ecf6"><svg aria-hidden="true" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><defs></defs><ellipse cx="100" cy="128" rx="62" ry="6" fill="#000" opacity=".07"/><g stroke="#23201b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="52" y="18" width="34" height="48" rx="4" fill="#23365a" transform="rotate(-10 69 42)"/><circle cx="66" cy="38" r="6" fill="none" stroke="#e0b54a" stroke-width="1.8" />
+<rect x="84" y="12" width="34" height="48" rx="4" fill="#7a2335"/><circle cx="101" cy="32" r="6" fill="none" stroke="#e0b54a" stroke-width="1.8"/>
+<rect x="114" y="18" width="34" height="48" rx="4" fill="#2e5d47" transform="rotate(10 131 42)"/><circle cx="134" cy="38" r="6" fill="none" stroke="#e0b54a" stroke-width="1.8"/>
+<rect x="38" y="50" width="124" height="72" rx="11" fill="#e8b4b8"/>
+<path d="M38 60h124" stroke-width="1.6" stroke-dasharray="3 4"/><rect x="150" y="55" width="14" height="9" rx="2" fill="#23201b" stroke-width="1.4"/>
+<rect x="58" y="78" width="40" height="28" rx="4" fill="#fff" stroke-width="1.6"/><path d="M66 86h24M66 94h16" stroke-width="1.6"/>
+<path d="M120 84c6 4 6 12 0 16M128 80c10 6 10 18 0 24M136 76c14 8 14 24 0 32" fill="none" stroke-width="1.8" stroke="#23201b"/></g></svg><span class="pr-tag">RFID safe</span></span>
 <h3>BOACAY Family Travel Document Holder (RFID)</h3>
 <p>Passports, boarding passes and cards for the whole family in one place.</p>
 <span class="pr-go">View on Amazon →</span>
