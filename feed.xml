@@ -6,8 +6,16 @@
 <atom:link href="https://travelyourbest.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Honest travel guides, top things to do and the best photo spots, from Andrew &amp; Melody.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 26 Nov 2026 12:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
 <image><url>https://travelyourbest.com/favicon.png</url><title>Travel Your Best</title><link>https://travelyourbest.com/</link></image>
+<item>
+<title>Rovaniemi Travel Guide: Top Things to Do &amp; Best Photo Spots</title>
+<link>https://travelyourbest.com/rovaniemi.html</link>
+<description>The northern lights, Santa Claus Village, huskies and polar bears: our magical December week in Rovaniemi, Lapland.</description>
+<guid isPermaLink="true">https://travelyourbest.com/rovaniemi.html</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://travelyourbest.com/images/rovaniemi-aurora-couple-leg-pop.webp" medium="image"/>
+</item>
 <item>
 <title>Our Cruises: Royal Caribbean, MSC, Norwegian &amp; Celebrity from Miami</title>
 <link>https://travelyourbest.com/cruises.html</link>
@@ -310,7 +318,7 @@
 <description>Our honest Barcelona guide: Sagrada Família, Park Güell, Barceloneta beach and a Montserrat day trip. Top things to do and best photo spots.</description>
 <guid isPermaLink="true">https://travelyourbest.com/barcelona.html</guid>
 <pubDate>Sat, 15 Aug 2026 12:00:00 GMT</pubDate>
-<media:content url="https://travelyourbest.com/images/barcelona-park-guell-bench-couple.webp" medium="image"/>
+<media:content url="https://travelyourbest.com/images/barcelona-sagrada-familia-couple.webp" medium="image"/>
 </item>
 <item>
 <title>Bali Travel Guide: Top Things to Do &amp; Best Photo Spots</title>

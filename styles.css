@@ -723,3 +723,17 @@ html.explore-open{overflow:hidden}
 .yt-link span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e62117;color:#fff;font-size:.6rem;padding-left:2px}
 .yt-link:hover{border-color:var(--accent);color:var(--accent-ink)}
 .spot-body .tag + .yt-link{display:flex;width:max-content}
+
+/* Gallery "See all" collapse (galleries with more than 12 photos) */
+.gallery-wrap{position:relative}
+.gallery-wrap.is-collapsed .gallery img:nth-child(n+10){display:none}
+.gallery-wrap.is-collapsed::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;max-height:260px;background:linear-gradient(to bottom,rgba(255,255,255,0),var(--paper,#fff) 92%);pointer-events:none}
+.section-tint .gallery-wrap.is-collapsed::after{background:linear-gradient(to bottom,rgba(255,255,255,0),var(--paper-2,#f1f5f8) 92%)}
+.gallery-more{display:flex;justify-content:center;margin-top:18px}
+.gallery-more button{font:inherit;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;border:1.5px solid var(--ink,#17140f);background:#fff;color:var(--ink,#17140f);cursor:pointer}
+.gallery-more button:hover{background:var(--ink,#17140f);color:#fff}
+.gallery-more svg{transition:transform .2s}
+.gallery-more button[aria-expanded="true"] svg{transform:rotate(180deg)}
+@media (max-width:820px){
+  .gallery-wrap.is-collapsed .gallery img:nth-child(n+9){display:none}
+}

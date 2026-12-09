@@ -16,7 +16,7 @@ function tybUrl(u){ // resolve a root-relative page link from inside /es/
 }
 const ES_NAMES = {'Lisbon':'Lisboa','Milan':'Milán','Paris':'París','Rome':'Roma','Vienna':'Viena','Amsterdam':'Ámsterdam','Athens':'Atenas','Balearic Islands':'Islas Baleares','Beijing':'Pekín','Cairo':'El Cairo','Cappadocia':'Capadocia','Dominican Republic':'República Dominicana','Florence':'Florencia','Israel & Palestine':'Israel y Palestina','Istanbul':'Estambul','Japan':'Japón','Lake Como':'Lago de Como','London':'Londres','Mauritius':'Mauricio','Mexico':'México','Morocco':'Marruecos','Positano & Capri':'Positano y Capri','Prague':'Praga','Sicily':'Sicilia','Singapore':'Singapur','Strasbourg & Alsace':'Estrasburgo y Alsacia','Thailand':'Tailandia','Tunis':'Túnez','Venice':'Venecia'};
 function tybName(n){ return TYB_ES ? (ES_NAMES[n] || n) : n; }
-const ES_SUBS = {"Netherlands": "Países Bajos", "Greece": "Grecia", "Ibiza, Menorca & Mallorca · Spain": "Ibiza, Menorca y Mallorca · España", "Spain": "España", "Egypt": "Egipto", "Turkey": "Turquía", "Punta Cana, Samaná & more": "Punta Cana, Samaná y más", "Croatia": "Croacia", "Bologna, Pisa & Italy": "Bolonia, Pisa e Italia", "Jerusalem, Bethlehem & Tel Aviv": "Jerusalén, Belén y Tel Aviv", "Osaka, Kyoto & Tokyo": "Osaka, Kioto y Tokio", "Italy": "Italia", "Canary Islands · Spain": "Islas Canarias · España", "England": "Inglaterra", "Morondava & the Avenue of the Baobabs": "Morondava y la Avenida de los Baobabs", "Le Morne, Chamarel & Île aux Cerfs": "Le Morne, Chamarel e Île aux Cerfs", "Czech Republic: Old Town, Charles Bridge & the castle": "República Checa: Ciudad Vieja, Puente de Carlos y el castillo", "Cozumel & Costa Maya": "Cozumel y Costa Maya", "Miami & Fort Lauderdale · Florida": "Miami y Fort Lauderdale · Florida", "Quebec, Canada": "Quebec, Canadá", "Marrakesh, Sahara & more": "Marrakech, el Sáhara y más", "Amalfi Coast · Italy": "Costa Amalfitana · Italia", "Mahé, Praslin & La Digue": "Mahé, Praslin y La Digue", "Palermo & Mondello · Italy": "Palermo y Mondello · Italia", "Singapore": "Singapur", "France": "Francia", "Bangkok & Phuket": "Bangkok y Phuket", "Tunisia": "Túnez", "Burano, Murano & Italy": "Burano, Murano e Italia", "Hanoi & Ninh Binh": "Hanói y Ninh Binh", "Czech Republic": "República Checa", "Indonesia": "Indonesia", "China": "China", "Bahamas": "Bahamas", "Jamaica": "Jamaica", "Madagascar": "Madagascar", "Mauritius": "Mauricio", "Seychelles": "Seychelles", "Vietnam": "Vietnam", "Japan": "Japón", "Morocco": "Marruecos", "USA": "EE. UU.", "Canada": "Canadá", "Mexico": "México", "Israel & Palestine": "Israel y Palestina", "Dominican Republic": "República Dominicana", "Portugal: Baixa, Alfama, Belém & Sintra": "Portugal: Baixa, Alfama, Belém y Sintra", "Austria": "Austria", "The Colosseum, Trevi & the Pantheon · Italy": "El Coliseo, la Fontana di Trevi y el Panteón · Italia", "The Duomo & the Galleria · Italy": "El Duomo y la Galería · Italia", "France: Eiffel Tower, Louvre & Montmartre": "Francia: torre Eiffel, Louvre y Montmartre"};
+const ES_SUBS = {'Lapland, Finland':'Laponia, Finlandia',"Netherlands": "Países Bajos", "Greece": "Grecia", "Ibiza, Menorca & Mallorca · Spain": "Ibiza, Menorca y Mallorca · España", "Spain": "España", "Egypt": "Egipto", "Turkey": "Turquía", "Punta Cana, Samaná & more": "Punta Cana, Samaná y más", "Croatia": "Croacia", "Bologna, Pisa & Italy": "Bolonia, Pisa e Italia", "Jerusalem, Bethlehem & Tel Aviv": "Jerusalén, Belén y Tel Aviv", "Osaka, Kyoto & Tokyo": "Osaka, Kioto y Tokio", "Italy": "Italia", "Canary Islands · Spain": "Islas Canarias · España", "England": "Inglaterra", "Morondava & the Avenue of the Baobabs": "Morondava y la Avenida de los Baobabs", "Le Morne, Chamarel & Île aux Cerfs": "Le Morne, Chamarel e Île aux Cerfs", "Czech Republic: Old Town, Charles Bridge & the castle": "República Checa: Ciudad Vieja, Puente de Carlos y el castillo", "Cozumel & Costa Maya": "Cozumel y Costa Maya", "Miami & Fort Lauderdale · Florida": "Miami y Fort Lauderdale · Florida", "Quebec, Canada": "Quebec, Canadá", "Marrakesh, Sahara & more": "Marrakech, el Sáhara y más", "Amalfi Coast · Italy": "Costa Amalfitana · Italia", "Mahé, Praslin & La Digue": "Mahé, Praslin y La Digue", "Palermo & Mondello · Italy": "Palermo y Mondello · Italia", "Singapore": "Singapur", "France": "Francia", "Bangkok & Phuket": "Bangkok y Phuket", "Tunisia": "Túnez", "Burano, Murano & Italy": "Burano, Murano e Italia", "Hanoi & Ninh Binh": "Hanói y Ninh Binh", "Czech Republic": "República Checa", "Indonesia": "Indonesia", "China": "China", "Bahamas": "Bahamas", "Jamaica": "Jamaica", "Madagascar": "Madagascar", "Mauritius": "Mauricio", "Seychelles": "Seychelles", "Vietnam": "Vietnam", "Japan": "Japón", "Morocco": "Marruecos", "USA": "EE. UU.", "Canada": "Canadá", "Mexico": "México", "Israel & Palestine": "Israel y Palestina", "Dominican Republic": "República Dominicana", "Portugal: Baixa, Alfama, Belém & Sintra": "Portugal: Baixa, Alfama, Belém y Sintra", "Austria": "Austria", "The Colosseum, Trevi & the Pantheon · Italy": "El Coliseo, la Fontana di Trevi y el Panteón · Italia", "The Duomo & the Galleria · Italy": "El Duomo y la Galería · Italia", "France: Eiffel Tower, Louvre & Montmartre": "Francia: torre Eiffel, Louvre y Montmartre"};
 function tybSub(t){ return TYB_ES ? (ES_SUBS[t] || t) : t; }
 const L = TYB_ES ? {
   where:'¿A dónde vamos?', search:'Busca un destino…', none:'No se encontró ningún destino', close:'Cerrar', home:'Inicio', explore:'Destinos',
@@ -48,7 +48,7 @@ const DESTS = [
   {n:'Athens',s:'Greece',u:'athens.html',r:'eu',i:'athens-acropolis-hill.webp'},
   {n:'Bali',s:'Indonesia',u:'bali.html',r:'as',i:'lempuyang-gates-melody.webp'},
   {n:'Balearic Islands',s:'Ibiza, Menorca & Mallorca · Spain',u:'balearic-islands.html',r:'eu',i:'menorca-turquoise-cove-couple.webp'},
-  {n:'Barcelona',s:'Spain',u:'barcelona.html',r:'eu',i:'barcelona-park-guell-bench-couple.webp'},
+  {n:'Barcelona',s:'Spain',u:'barcelona.html',r:'eu',i:'barcelona-sagrada-familia-couple.webp'},
   {n:'Beijing',s:'China',u:'beijing.html',r:'as',i:'greatwall-arms-melody.webp'},
   {n:'Cairo',s:'Egypt',u:'cairo.html',r:'af',i:'giza-jump-melody.webp'},
   {n:'Cappadocia',s:'Turkey',u:'cappadocia.html',r:'me',i:'cappadocia-snow-valley-couple.webp'},
@@ -76,6 +76,7 @@ const DESTS = [
   {n:'Positano & Capri',s:'Amalfi Coast · Italy',u:'positano.html',r:'it',i:'positano-panorama.webp'},
   {n:'Prague',s:'Czech Republic: Old Town, Charles Bridge & the castle',u:'prague.html',r:'eu',i:'prague-couple-riverside-charles-bridge.webp'},
   {n:'Rome',s:'The Colosseum, Trevi & the Pantheon · Italy',u:'rome.html',r:'it',i:'rome-colosseum-couple.webp'},
+  {n:'Rovaniemi',s:'Lapland, Finland',u:'rovaniemi.html',r:'eu',i:'rovaniemi-aurora-couple-leg-pop.webp'},
   {n:'Seychelles',s:'Mahé, Praslin & La Digue',u:'seychelles.html',r:'af',i:'seychelles-source-dargent-couple-on-boulder.webp'},
   {n:'Sicily',s:'Palermo & Mondello · Italy',u:'sicily.html',r:'it',i:'sicily-palermo-cathedral-couple-palms.webp'},
   {n:'Singapore',s:'Singapore',u:'singapore.html',r:'as',i:'singapore-mbs-rooftop-couple.webp'},
@@ -273,7 +274,7 @@ const Explorer = (function(){
     ['cappadocia.html','Turkey','home-hero-couple.webp'],
     ['thailand.html','Phuket','phuket-elephant-kiss.webp'],
     ['seychelles.html','Indian Ocean','seychelles-source-dargent-couple-on-boulder.webp'],
-    ['barcelona.html','Our home city','barcelona-park-guell-bench-couple.webp'],
+    ['barcelona.html','Our home city','barcelona-sagrada-familia-couple.webp'],
     ['cairo.html','Egypt','giza-jump-melody.webp'],
     ['como.html','Italy','como-villa-terrace-melody.webp'],
     ['madagascar.html','Avenue of the Baobabs','madagascar-baobab-avenue-couple-walking.webp']
@@ -746,5 +747,38 @@ const Explorer = (function(){
     leaving = false;
     document.querySelectorAll('.tyb-takeoff').forEach(n => n.remove());
     document.querySelectorAll('.tko-press').forEach(n => n.classList.remove('tko-press'));
+  });
+})();
+
+/* Gallery "See all" button: collapse long galleries to the first rows */
+(function () {
+  var es = (document.documentElement.lang || '').toLowerCase().indexOf('es') === 0;
+  document.querySelectorAll('.gallery').forEach(function (g) {
+    var n = g.querySelectorAll('img').length;
+    if (n <= 12) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'gallery-wrap is-collapsed';
+    g.parentNode.insertBefore(wrap, g);
+    wrap.appendChild(g);
+    var bar = document.createElement('div');
+    bar.className = 'gallery-more';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false');
+    var arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+    var more = (es ? 'Ver las ' + n + ' fotos' : 'See all ' + n + ' photos') + ' ' + arrow;
+    var less = (es ? 'Ver menos' : 'Show fewer') + ' ' + arrow;
+    btn.innerHTML = more;
+    bar.appendChild(btn);
+    wrap.parentNode.insertBefore(bar, wrap.nextSibling);
+    btn.addEventListener('click', function () {
+      var open = wrap.classList.toggle('is-collapsed') === false;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.innerHTML = open ? less : more;
+      if (!open) {
+        var top = wrap.getBoundingClientRect().top + window.pageYOffset - 140;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    });
   });
 })();

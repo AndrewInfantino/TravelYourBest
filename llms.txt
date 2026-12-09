@@ -2,7 +2,7 @@
 
 > Honest, first-person travel guides from a couple, Andrew Infantino & Melody Guzman, who love the journey as much as the destination. Each guide covers the top things to do, the best photo spots and the most Instagram-worthy places in a destination, written from real trips, with hand-picked tours we'd recommend. All photos are our own.
 
-Travel Your Best is an independent travel-guide site covering 41 destinations across Europe, Asia, the Americas, Africa, the Indian Ocean and the Middle East. Content is practical and experience-based: what to see, where the best photos are, how to get around, and which tours are worth booking.
+Travel Your Best is an independent travel-guide site covering 42 destinations across Europe, Asia, the Americas, Africa, the Indian Ocean and the Middle East. Content is practical and experience-based: what to see, where the best photos are, how to get around, and which tours are worth booking.
 
 ## Destinations
 - [Amsterdam](https://travelyourbest.com/amsterdam.html): Our honest Amsterdam travel guide: the top things to do, must-visit sights, best photo spots and most Instagram-worthy places in Amsterdam, Netherlands, from…
@@ -46,6 +46,7 @@ Travel Your Best is an independent travel-guide site covering 41 destinations ac
 - [Thailand](https://travelyourbest.com/thailand.html): Our honest Thailand travel guide: the top things to do, must-visit sights, best photo spots and most Instagram-worthy places in Thailand, featuring Bangkok…
 - [Tunis](https://travelyourbest.com/tunis.html): Our honest Tunis travel guide: the top things to do, must-visit sights, best photo spots and most Instagram-worthy places in Tunis, featuring Sidi Bou Said…
 - [Venice](https://travelyourbest.com/venice.html): Our guide to Venice, Italy: the top things to do, best photo spots and most Instagram-worthy places, from gondola rides and the Grand Canal to St Mark's…
+- [Rovaniemi](https://travelyourbest.com/rovaniemi.html): Our guide to Rovaniemi, Finnish Lapland: the northern lights on a guided aurora hunt, Santa Claus Village and the Arctic Circle, Arctic Circle Husky Park, a private hike and fireside BBQ with ToTheNorth, Ranua Wildlife Park polar bears, snowmobiling at Northern Lights Park, a sauna and ice bath at Roiske, the Arktikum, and where we ate.
 - [Vienna](https://travelyourbest.com/vienna.html): Our guide to Vienna, Austria: St Stephen's Cathedral, the Graben, Neuer Markt, Fiaker carriages, the Hofburg, Café Central and the Sachertorte.
 - [Vietnam](https://travelyourbest.com/vietnam.html): Our honest Vietnam travel guide: the top things to do, must-visit sights, best photo spots and most Instagram-worthy places in Vietnam, featuring Hanoi and…
 

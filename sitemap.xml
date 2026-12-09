@@ -202,6 +202,15 @@
     <image:image>
       <image:loc>https://travelyourbest.com/images/montserrat-heather-melody.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/barcelona-sunset-cruise-port-vell-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/barcelona-sunset-cruise-bow-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/barcelona-sunset-cruise-w-hotel-night.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://travelyourbest.com/bali.html</loc>
@@ -3059,5 +3068,100 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://travelyourbest.com/cruises.html"/>
     <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://travelyourbest.com/rovaniemi.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-aurora-couple-leg-pop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-kemijoki-river-sunset-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-kemijoki-riverside-bridge-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-kemijoki-pink-sunset.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-christmas-tree-night-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-christmas-tree-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-frosted-trees-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-red-sled-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-arktikum-museum-exterior.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-arktikum-museum-selfie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-culture-pass.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-roiske-ice-hole-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-roiske-lake-steps-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-roiske-frozen-lake-ice-hole.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-roiske-ice-bath-andrew.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-santa-claus-village-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-santa-claus-village-tower.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-santa-claus-village-gingerbread-selfie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-santa-claus-village-reindeer.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-meeting-santa-selfie.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-meeting-santa-photo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-arctic-circle-tower-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-arctic-circle-globe-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-arctic-circle-cutout-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-santa-claus-village-night-tent.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-husky-park-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-husky-park-melody.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-husky-closeup.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-tothenorth-mountaintop-couple.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://travelyourbest.com/images/rovaniemi-tothenorth-campfire-bbq.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
