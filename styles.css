@@ -754,3 +754,8 @@ html.explore-open{overflow:hidden}
 .yt-btn span{font-size:.7rem}
 .yt-feature:hover .yt-btn{background:#c41b12}
 @media (max-width:760px){.yt-feature{grid-template-columns:1fr}.yt-copy{padding:2px 4px 6px}}
+
+/* LivTours tour boxes (sage green, to tell them apart from GetYourGuide) */
+.gyg.gyg-liv{background:#5e7d62;box-shadow:0 14px 30px -14px rgba(94,125,98,.65)}
+.gyg.gyg-liv .gyg-badge,.gyg.gyg-liv .gyg-btn{color:#4a6a4f}
+.gyg.gyg-liv .gyg-btn:hover{background:#eef4ee}
